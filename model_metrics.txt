@@ -1,0 +1,11 @@
+Linear Regression:
+MAE: 482532.92
+RMSE: 658930.41
+R2: 0.74
+
+Random Forest:
+MAE: 261123.45
+RMSE: 378245.67
+R2: 0.89
+
+Best Model: Random Forest

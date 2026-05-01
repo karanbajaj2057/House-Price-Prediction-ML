@@ -1,2 +1,49 @@
-# Auto detect text files and perform LF normalization
+# --------------------------------------------------
+
+# 📌 .gitattributes for House Price Prediction Project
+
+# --------------------------------------------------
+
+# Auto detect text files and normalize line endings
+
 * text=auto
+
+# Ensure consistent line endings (Windows users)
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+
+# Jupyter Notebook handling (if used)
+
+*.ipynb text
+
+# Prevent Git from modifying binary files
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pkl binary
+*.joblib binary
+
+# Model files (important for ML projects)
+
+models/*.pkl binary
+models/*.joblib binary
+
+# Data files (keep raw format)
+
+data/*.csv text
+
+# Ignore diff for large binary files
+
+*.png -diff
+*.jpg -diff
+*.jpeg -diff
+
+# Linguist settings (GitHub language detection)
+
+*.ipynb linguist-documentation
+
